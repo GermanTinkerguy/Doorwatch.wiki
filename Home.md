@@ -33,6 +33,6 @@ If the door is open for a longer time, there is an alarm.
 
 ### Setup
 
-PB 4 - Reedcontact -> Is an opener, cause the door is constantly closed. If you need a closer you have to change the operator <!>.
-PB 5 - green LED
-PB 6 - red LED or buzzerSummer
+- PB 4 - Reedcontact -> Is an opener, cause the door is constantly closed. If you need a closer you have to change the operator <!>
+- PB 5 - green LED
+- PB 6 - red LED or buzzer
